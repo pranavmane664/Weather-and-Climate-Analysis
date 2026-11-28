@@ -235,4 +235,4 @@ This project demonstrates practical Data Analytics skills, including data genera
 
 ## Streamlit Dashboard
 
-![Weather Dashboard](./outputs/dashboard_screenshot.png)
+![Weather Dashboard](outputs/dashboard_screenshot.png)
