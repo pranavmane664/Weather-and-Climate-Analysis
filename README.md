@@ -227,8 +227,7 @@ weather-climate-analysis/
 
 ### 8. Weather Correlation Heatmap
 ![Weather Correlation](outputs/08_weather_correlation.png)
-### Live Dashboard
-https://nvaeovfudpukqrucqw7493.streamlit.app/
+
 
 \## Conclusion
 
