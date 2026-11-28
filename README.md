@@ -199,6 +199,31 @@ weather-climate-analysis/
 └── README.md
 
 ```
+## Project Visualizations
+
+### 1. City-wise Temperature
+![City Temperature](outputs/01_city_temperature.png)
+
+### 2. Monthly Rainfall
+![Monthly Rainfall](outputs/02_monthly_rainfall.png)
+
+### 3. Weather Condition Distribution
+![Weather Distribution](outputs/03_weather_distribution.png)
+
+### 4. Temperature Distribution
+![Temperature Histogram](outputs/04_temperature_histogram.png)
+
+### 5. Temperature vs Humidity
+![Temperature Humidity](outputs/05_temperature_humidity.png)
+
+### 6. City-wise Temperature Boxplot
+![Temperature Boxplot](outputs/06_city_temperature_boxplot.png)
+
+### 7. Temperature and Rainfall Comparison
+![Temperature Rainfall](outputs/07_temperature_rainfall.png)
+
+### 8. Weather Correlation Heatmap
+![Weather Correlation](outputs/08_weather_correlation.png)
 
 
 
