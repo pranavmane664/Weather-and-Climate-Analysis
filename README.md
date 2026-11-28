@@ -227,7 +227,7 @@ weather-climate-analysis/
 
 ## Streamlit Dashboard
 
-![Weather Dashboard](outputs/ dashboard_screenshot.png.png)
+![Weather Dashboard](outputs/dashboard_screenshot.png.png)
 
 \## Conclusion
 
