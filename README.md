@@ -201,7 +201,7 @@ weather-climate-analysis/
 ```
 ## Project Visualizations
 
-### 1. City-wise Temperature
+### 1. City-wise Temperature Analysis
 ![City Temperature](outputs/01_city_temperature.png)
 
 ### 2. Monthly Rainfall
