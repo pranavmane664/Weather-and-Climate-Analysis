@@ -225,7 +225,9 @@ weather-climate-analysis/
 ### 8. Weather Correlation Heatmap
 ![Weather Correlation](outputs/08_weather_correlation.png)
 
+## Streamlit Dashboard
 
+![Weather Dashboard](outputs/dashboard_screenshot.png)
 
 \## Conclusion
 
