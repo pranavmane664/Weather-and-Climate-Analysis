@@ -224,9 +224,7 @@ weather-climate-analysis/
 
 ### 8. Weather Correlation Heatmap
 ![Weather Correlation](outputs/08_weather_correlation.png)
-## Streamlit Dashboard
 
-![Weather Dashboard](./outputs/dashboard_screenshot.png)
 \## Conclusion
 
 This project demonstrates practical Data Analytics skills, including data generation, data cleaning, exploratory data analysis, data visualization and interactive dashboard development.
@@ -235,3 +233,6 @@ This project demonstrates practical Data Analytics skills, including data genera
 
 \*\*Developed as a Data Analytics Portfolio Project.\*\*
 
+## Streamlit Dashboard
+
+![Weather Dashboard](./outputs/dashboard_screenshot.png)
