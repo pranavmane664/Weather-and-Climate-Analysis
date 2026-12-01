@@ -244,3 +244,13 @@ This project demonstrates practical Data Analytics skills, including data genera
 ## Streamlit Dashboard
 
 ![Weather Dashboard](outputs/dashboard_screenshot.png)
+
+
+## 👨‍💻 Author
+
+**Pranav Pradip Mane**
+
+**GitHub:** [pranavmane664](https://github.com/pranavmane664)
+
+BCA Graduate | Python | SQL | Data Analytics | Machine Learning
+
