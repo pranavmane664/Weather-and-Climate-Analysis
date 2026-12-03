@@ -62,27 +62,6 @@ The project explores temperature, rainfall, humidity, wind speed and atmospheric
 \- Streamlit
 
 
-
-\## Business Questions
-
-1\. Which month has the highest temperature?
-
-2\. Which city receives the highest rainfall?
-
-3\. How does humidity change with temperature?
-
-4\. Which months receive the most rainfall?
-
-5\. What is the relationship between wind speed and temperature?
-
-6\. Which city has the highest average temperature?
-
-7\. How do temperature and rainfall compare monthly?
-
-8\. Is atmospheric pressure related to weather conditions?
-
-
-
 \## Visualizations
 
 \- City-wise Temperature Line Plot
